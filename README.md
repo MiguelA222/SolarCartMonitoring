@@ -1,0 +1,1 @@
+Arduino and ESP32 code for the solar cart monitoring system. This established and verified communication between the two microcontrollers, but we will still need to modify code after connecting sensors.
